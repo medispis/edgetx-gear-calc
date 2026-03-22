@@ -1,6 +1,6 @@
-# EdgeTX Gear Ratio Calculator
+# edgetx-gear-calc
 
-A gear ratio calculator Lua tool for EdgeTX radios. Calculates final drive ratio (FDR), rollout, and theoretical top speed for RC cars.
+Gear ratio calculator tool for EdgeTX radios. Calculates final drive ratio (FDR), rollout, and theoretical top speed for RC cars.
 
 **This script was created with AI assistance. Calculations and code may not be fully reliable. Use as a rough reference, not as precise engineering data.**
 
